@@ -17,7 +17,7 @@ The original implementation briefly produced invalid hourly-reset results becaus
 
 `file_manifest.json` records package file sizes and SHA-256 digests. Source scripts supplied here replace the original machine-specific analysis paths with package-relative paths; numerical methods are unchanged.
 
-## Release v1.0.0
+## Release v1.0.1
 
 Companion data and code for **Assessing battery storage delivery from aggregated wind power records: bounds and information limits**, Junjie Zhang, Shanghai International Studies University. Target journal: Energy Sources, Part A: Recovery, Utilization, and Environmental Effects. This is a reproducibility release, not a claim of journal acceptance.
 

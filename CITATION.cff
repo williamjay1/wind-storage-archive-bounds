@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this release and both original source datasets."
 type: software
 title: "Wind storage archive bounds: reproducibility data and code"
-version: 1.0.0
+version: 1.0.1
 authors:
   - family-names: Zhang
     given-names: Junjie

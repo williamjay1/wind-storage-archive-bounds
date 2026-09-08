@@ -12,7 +12,7 @@
   {
     "file": ".zenodo.json",
     "bytes": 1195,
-    "sha256": "721d66e153347924291c046a2359cf24039ab3d7946068256e4ad99c2215ac95"
+    "sha256": "cce244dfd5f54e546e19b53b1724debacd4ca26e9c0270b0f96fca3d7dd3e491"
   },
   {
     "file": "audit_completed_field_outputs.py",
@@ -27,7 +27,7 @@
   {
     "file": "CITATION.cff",
     "bytes": 387,
-    "sha256": "0ad50fbdfa16472bd26c06bd0f0615c7f6fecbc1d765211514f634dafcfae8c4"
+    "sha256": "f730f65663f34b36aefff238828aaa008c7c47efc42957e11ac43be32e8e895c"
   },
   {
     "file": "DATA_PROVENANCE.md",
@@ -117,12 +117,12 @@
   {
     "file": "README.md",
     "bytes": 5087,
-    "sha256": "5a7c2fae3072cfcefda70460319cb53f0dcf68a63c02970438f7e20bb4b17897"
+    "sha256": "d94c2369ed36b5e60131203261bfe88584f359e7d1cd55a38a3fcb7a76f39644"
   },
   {
     "file": "RELEASE_VALIDATION.json",
     "bytes": 761,
-    "sha256": "44b03e8378541a5387fff7f3a0ac49d0cdb21b40c4f431849ed7c852f28dc165"
+    "sha256": "8193b7bc489561b6ca25d42347f3693f2b94058dbb593c2ea28fa63d58ad3f76"
   },
   {
     "file": "requirements.txt",

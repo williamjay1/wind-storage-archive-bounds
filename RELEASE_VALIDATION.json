@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "cache_rebuild": "13 dataframes exactly equal to distributed caches",
   "completed_field_audit": {
     "kelmarsh": 252,
