@@ -3,7 +3,7 @@ import sys,time,json,itertools
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import runtime_compat
 import numpy as np,pandas as pd
-from storage_summary_fast import robust_summary_lower
+from storage_exact import robust_summary_lower
 from storage_block import block_delivery,delivery_lp
 from telemetry_bounds import spill_bounds
 ROOT=Path(__file__).resolve().parent
@@ -59,7 +59,7 @@ for year in [2016,2019]:
             lp=delivery_lp(X[audit].ravel(),cap,power,energy)
             direct=float(block_delivery(X[audit].ravel(),cap,power,energy)[0]);error=abs(lp-direct)
             checks.append({'unit':unit,'year':year,'cap':cap,'power':power,'energy':energy,'steps':len(audit)*6,'lp_error':error})
-            row={'unit':unit,'year':year,'cap':cap,'power':power,'energy':energy,'eta':.95,'grid':257,'hours':len(X),'runs':len(runs),'longest_run_hours':max(map(len,runs)),'fine_delivery':fine,'lower':lower,'upper':upper,'width':upper-lower,'delivery_relative_width':(upper-lower)/fine if fine else None,'no_storage_delivery':no_fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'reset_lower':reset,'generic_lower':generic,'contains':contains,'seconds':time.perf_counter()-t}
+            row={'unit':unit,'year':year,'cap':cap,'power':power,'energy':energy,'eta':.95,'algorithm':'exact','hours':len(X),'runs':len(runs),'longest_run_hours':max(map(len,runs)),'fine_delivery':fine,'lower':lower,'upper':upper,'width':upper-lower,'delivery_relative_width':(upper-lower)/fine if fine else None,'no_storage_delivery':no_fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'reset_lower':reset,'generic_lower':generic,'contains':contains,'seconds':time.perf_counter()-t}
             rows.append(row)
             pd.DataFrame(rows).to_csv(OUT/'kelmarsh_main_validation.csv',index=False)
             pd.DataFrame(checks).to_csv(OUT/'kelmarsh_lp_checks.csv',index=False)

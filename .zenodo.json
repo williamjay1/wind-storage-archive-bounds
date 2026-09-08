@@ -1,7 +1,7 @@
 {
-  "title": "Wind storage archive bounds: reproducibility data and code",
+  "title": "Exact storage delivery bounds: reproducibility data and code",
   "upload_type": "software",
-  "description": "Data and executable analysis accompanying Assessing battery storage delivery from aggregated wind power records: bounds and information limits. Includes reduced Kelmarsh and SMARTEOLE operating records, deterministic storage bounds, compatible-history checks, field results and engineering screening. Third-party data licenses are specified in DATA_PROVENANCE.md; MIT applies to original code. This is research software and data, not a journal publication.",
+  "description": "Data and code for Exact storage delivery bounds from aggregated wind power records. Version 1.1.0 adds an exact two-parameter recursion, 600 independent verification cases, reruns 522 hourly field scenarios and 72 resolution cases, and provides compatible histories, efficiency and continuity sensitivities, computational benchmarks and period-energy screening. Original data licenses and attribution are documented in DATA_PROVENANCE.md. This is research software and data, not a journal publication.",
   "creators": [
     {
       "name": "Zhang, Junjie",
@@ -9,7 +9,7 @@
       "orcid": "0009-0004-8821-4018"
     }
   ],
-  "version": "1.0.1",
+  "version": "1.1.0",
   "license": "mit",
   "keywords": [
     "wind energy",

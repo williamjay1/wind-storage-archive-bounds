@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "cases": 600,
+  "lp_cases": 250,
+  "vertex_cases": 400,
+  "max_witness_error": 3.3217872896784684e-13,
+  "max_lp_error": 3.108624468950438e-14,
+  "max_vertex_error": 1.7763568394002505e-15,
+  "seconds": 9.84805889998097,
+  "python": "3.12.10",
+  "numpy": "2.5.1"
+}

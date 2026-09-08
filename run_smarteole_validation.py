@@ -3,7 +3,7 @@ import sys,json,time,itertools
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import runtime_compat
 import pandas as pd,numpy as np
-from storage_summary_fast import robust_summary_lower
+from storage_exact import robust_summary_lower
 from storage_block import delivery_lp
 from telemetry_bounds import spill_bounds
 ROOT=Path(__file__).resolve().parent;OUT=ROOT/'results'
@@ -52,7 +52,7 @@ for threshold in [30,54]:
             lp=delivery_lp(X[audit].ravel(),q,power,energy,dt=1/60)
             direct=dispatch(X[audit].ravel(),q,power,energy,1/60);lp_error=abs(lp-direct)
             contains=lower<=fine+tol and fine<=upper+tol and gain_lo<=gain+tol and gain<=gain_hi+tol
-            row={'unit':unit,'count_threshold':threshold,'cap':q,'power':power,'energy':energy,'eta':.95,'grid':257,'hours':len(X),'runs':len(runs),'fine_delivery':fine,'lower':lower,'upper':upper,'width':upper-lower,'delivery_relative_width':(upper-lower)/fine if fine else None,'no_storage_delivery':no_fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'reset_lower':no_lo,'generic_lower':max(no_lo,upper-float(dev.sum())),'contains':contains,'lp_error':lp_error,'seconds':time.perf_counter()-t}
+            row={'unit':unit,'count_threshold':threshold,'cap':q,'power':power,'energy':energy,'eta':.95,'algorithm':'exact','hours':len(X),'runs':len(runs),'fine_delivery':fine,'lower':lower,'upper':upper,'width':upper-lower,'delivery_relative_width':(upper-lower)/fine if fine else None,'no_storage_delivery':no_fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'reset_lower':no_lo,'generic_lower':max(no_lo,upper-float(dev.sum())),'contains':contains,'lp_error':lp_error,'seconds':time.perf_counter()-t}
             rows.append(row);pd.DataFrame(rows).to_csv(OUT/'smarteole_main_validation.csv',index=False)
             print(json.dumps({k:row[k] for k in ['unit','count_threshold','cap','power','energy','hours','delivery_relative_width','gain_relative_width','contains','lp_error']}),flush=True)
             if not contains or lp_error>1e-7*max(1,abs(lp)):raise RuntimeError('Validation failure, retained outputs')

@@ -12,7 +12,7 @@ plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.spines.top'
 colors=['#176B87','#D27831','#7654A3']
 def save(fig,name):
     fig.savefig(OUT/(name+'.pdf'),bbox_inches='tight')
-    fig.savefig(OUT/(name+'.png'),dpi=900,bbox_inches='tight')
+    fig.savefig(OUT/(name+'.png'),dpi=1000,bbox_inches='tight')
     fig.savefig(OUT/(name+'_preview.png'),dpi=150,bbox_inches='tight')
     plt.close(fig)
 
@@ -64,14 +64,19 @@ for ax in axes:ax.set_xticks([10,30,60]);ax.set_xlabel('Archive interval (min)')
 save(fig,'figure3_archive_resolution')
 
 g=pd.read_csv(ROOT/'results/kelmarsh_sensitivity.csv');g=g[g.eta==.95]
+exact=pd.read_csv(ROOT/'results/kelmarsh_exact_sensitivity.csv');exact=exact[exact.eta==.95]
+g=g.merge(exact[['unit','energy','lower']].rename(columns={'lower':'exact'}),on=['unit','energy'],validate='many_to_one')
+b=pd.read_csv(ROOT/'results/exact_benchmark.csv');b=b[b['count']==60]
 fig,axes=plt.subplots(1,2,figsize=(6.8,3.15),layout='constrained')
+for grid,color,label in zip([0,257,1025],colors,['Exact','257 nodes','1025 nodes']):
+    z=b[b.grid==grid].sort_values('blocks')
+    axes[0].errorbar(z.blocks,z.seconds_median,yerr=[z.seconds_median-z.seconds_min,z.seconds_max-z.seconds_median],fmt='o-',color=color,label=label,lw=1.2,markersize=3,capsize=3)
+axes[0].set_xscale('log');axes[0].set_yscale('log');axes[0].set_xticks([24,168,8760],['24','168','8760'])
+axes[0].set_xlabel('Number of blocks');axes[0].set_ylabel('Runtime (s)');axes[0].set_title('a  Summary calculation',loc='left',fontsize=9,pad=10)
+axes[0].legend(frameon=False,loc='upper left')
 for key,z in g.groupby(['unit','energy']):
-    z=z.sort_values('grid');axes[0].plot(z.grid,np.maximum(z.computational_gap,1e-10),color='#176B87',alpha=.4,lw=.8,marker='o',markersize=2)
-axes[0].set_yscale('log');axes[0].set_xscale('log',base=2);axes[0].set_xticks([65,257,1025],['65','257','1025'])
-axes[0].set_xlabel('State grid nodes');axes[0].set_ylabel('Worst-value bracket gap (MWh/MW)');axes[0].set_title('a  Numerical precision',loc='left',fontsize=9,pad=10)
-ratio=(k.upper-k.generic_lower)/(k.upper-k.lower)
-axes[1].hist(ratio,bins=np.arange(4,29,2),color='#176B87',edgecolor='white')
-axes[1].axvline(ratio.median(),color='#D27831',lw=1.8,label=f'Median {ratio.median():.2f}')
-axes[1].set_xlabel('Generic width / dynamic width');axes[1].set_ylabel('Scenario count');axes[1].set_title('b  Bound tightening',loc='left',fontsize=9,pad=10);axes[1].legend(frameon=False,loc='upper right',bbox_to_anchor=(1,.87))
+    z=z.sort_values('grid');axes[1].plot(z.grid,np.maximum(z.exact-z.lower,1e-10),color='#176B87',alpha=.4,lw=.8,marker='o',markersize=2)
+axes[1].set_yscale('log');axes[1].set_xscale('log',base=2);axes[1].set_xticks([65,257,1025],['65','257','1025'])
+axes[1].set_xlabel('State grid nodes');axes[1].set_ylabel('Exact value minus lower value (MWh/MW)');axes[1].set_title('b  Discretization error',loc='left',fontsize=9,pad=10)
 save(fig,'figure4_precision_comparison')
-print('Created four vector PDF figures, 900 dpi PNGs and previews',flush=True)
+print('Created four vector PDF figures, 1000 dpi PNGs and previews',flush=True)

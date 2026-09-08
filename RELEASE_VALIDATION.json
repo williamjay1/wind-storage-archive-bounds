@@ -1,23 +1,23 @@
 {
   "status": "PASS",
-  "version": "1.0.1",
-  "cache_rebuild": "13 dataframes exactly equal to distributed caches",
-  "completed_field_audit": {
-    "kelmarsh": 252,
-    "smarteole": 270,
-    "resolution": 72,
-    "sensitivity": 90
+  "version": "1.1.0",
+  "input_caches": "Unchanged 13 caches; source rebuild equality verified for v1.0.1",
+  "exact_verification": {
+    "status": "PASS",
+    "cases": 600,
+    "lp_cases": 250,
+    "vertex_cases": 400,
+    "max_witness_error": 3.3217872896784684e-13,
+    "max_lp_error": 3.108624468950438e-14,
+    "max_vertex_error": 1.7763568394002505e-15,
+    "seconds": 9.84805889998097,
+    "python": "3.12.10",
+    "numpy": "2.5.1"
   },
-  "engineering_screening": 216,
-  "independent_checks": [
-    "storage_block",
-    "storage_initial_state",
-    "storage_robust_dp",
-    "storage_summary_fast",
-    "storage_witness",
-    "ambiguity_witnesses",
-    "validation_time_runs"
-  ],
-  "release_portability_fix": "Added missing pathlib.Path import in timestamp regression test; no numerical method change",
-  "scope": "Rechecked supplied results and independent tests; long main batches are supplied previously completed outputs, not rerun in this packaging step"
+  "completed_field_cases": 522,
+  "matched_resolution_cases": 72,
+  "efficiency_cases": 54,
+  "screening_decisions": 216,
+  "scope": "All new exact main, resolution, witness, continuity and efficiency runners executed before packaging. Independent checks repeated from portable release directory. Historical grid comparator is retained separately.",
+  "portable_checks": "PASS: exact, storage_block, initial_state, robust_dp, summary_fast, witness, ambiguity_witnesses, validation_time_runs and completed_field_outputs"
 }

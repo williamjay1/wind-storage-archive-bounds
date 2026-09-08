@@ -3,7 +3,7 @@ import sys,json,time
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import runtime_compat
 import numpy as np,pandas as pd
-from storage_adverse_witness import lower_and_witness
+from storage_exact import lower_and_witness
 from telemetry_bounds import spill_bounds
 ROOT=Path(__file__).resolve().parent;OUT=ROOT/'results'
 d=pd.read_parquet(ROOT/'datasets/smarteole_power_1min.parquet')
@@ -42,7 +42,7 @@ for unit,s in series.items():
             no_fine=float(np.minimum(X,.5).sum()/60);gain=fine-no_fine
             gain_lo=max(0.,lo-no_hi);gain_hi=upper-no_lo
             tol=1e-7*max(1,abs(fine));assert lo<=fine+tol and fine<=upper+tol and lo<=witness+tol
-            row={'unit':unit,'archive_minutes':minutes,'energy':E,'cap':.5,'power':.5,'grid':257,'hours':len(s)/60,'runs':len(runs),'fine_delivery':fine,'lower':lo,'worst_compatible_witness':witness,'computational_gap':witness-lo,'upper':upper,'delivery_relative_width':(upper-lo)/fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'seconds':time.perf_counter()-start}
+            row={'unit':unit,'archive_minutes':minutes,'energy':E,'cap':.5,'power':.5,'algorithm':'exact','hours':len(s)/60,'runs':len(runs),'fine_delivery':fine,'lower':lo,'worst_compatible_witness':witness,'computational_gap':witness-lo,'upper':upper,'delivery_relative_width':(upper-lo)/fine,'storage_gain':gain,'gain_lower':gain_lo,'gain_upper':gain_hi,'gain_relative_width':(gain_hi-gain_lo)/gain if gain>tol else None,'seconds':time.perf_counter()-start}
             rows.append(row);pd.DataFrame(rows).to_csv(OUT/'smarteole_resolution_validation.csv',index=False)
             print(json.dumps({k:row[k] for k in ['unit','archive_minutes','energy','delivery_relative_width','gain_relative_width','computational_gap']}),flush=True)
 print('COMPLETED',len(rows),'resolution cases',flush=True)

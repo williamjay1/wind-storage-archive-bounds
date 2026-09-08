@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import runtime_compat
 import numpy as np,pandas as pd
 from storage_summary_fast import extreme_block_totals
-from storage_adverse_witness import lower_and_witness
+from storage_exact import lower_and_witness
 from storage_block import delivery_lp
 ROOT=Path(__file__).resolve().parent;OUT=ROOT/'results'
 

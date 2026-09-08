@@ -5,7 +5,7 @@ import runtime_compat
 import numpy as np,pandas as pd
 from run_ambiguity_witnesses import balanced_profile,totals,family_gains,best_order_gain
 from storage_summary_fast import extreme_block_totals
-from storage_adverse_witness import lower_and_witness
+from storage_exact import lower_and_witness
 ROOT=Path(__file__).resolve().parent;OUT=ROOT/'results'
 
 def measured_gain(x,E):
