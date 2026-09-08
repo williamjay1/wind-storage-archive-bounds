@@ -27,7 +27,7 @@ After the field and ambiguity analyses, run `python run_engineering_screening.py
 
 All data required for the supplied analyses are tracked in Git and included in the release source archive. No Git LFS pointers or external download credentials are needed. Install dependencies with `python -m pip install -r requirements.txt`. See DATA_PROVENANCE.md for source attribution, units, transformations and license boundaries. The raw source archives remain available under their original DOIs.
 
-Zenodo archival status must be checked separately from GitHub publication. No new DOI is claimed until the corresponding public Zenodo record exists. A GitHub account connection alone does not enable a newly created repository in Zenodo.
+Release v1.0.1 is publicly archived at Zenodo: https://doi.org/10.5281/zenodo.22659535. The archive checksum and all 78 payload manifest entries have been verified. The version DOI identifies the frozen release; subsequent repository documentation commits do not change that archive.
 
 AI assistance was used in research development, literature work, Python implementation and verification, and drafting/editing. This statement does not assert unconfirmed author contribution roles.
 
