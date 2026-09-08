@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "cases": 120,
+  "max_error": 1.7763568394002505e-15,
+  "reference": "Independent LP with nonzero initial state and zero terminal salvage value; terminal state free"
+}

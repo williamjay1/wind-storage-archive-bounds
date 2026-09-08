@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scenario_threshold_evaluations": 216,
+  "thresholds_kw_per_mw": [
+    5,
+    10,
+    20
+  ],
+  "disjoint_exhaustive_classification": true,
+  "all_certified_and_ruled_out_agree_with_reference": true,
+  "basis": "Retrospective illustrative threshold sensitivity, not economic break-even or forecast."
+}

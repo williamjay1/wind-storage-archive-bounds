@@ -1,0 +1,6 @@
+{
+  "cases": 60,
+  "max_witness_lp_error": 5.329070518200751e-15,
+  "status": "PASS",
+  "description": "Explicit compatible fine trajectory, independent LP, and original DP comparison"
+}

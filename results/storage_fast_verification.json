@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "cases": 200,
+  "max_error": 1.7763568394002505e-15,
+  "reference": "Original exhaustive six-record vertex DP using identical state grids"
+}

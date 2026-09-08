@@ -1,0 +1,10 @@
+target_kw_per_mw,archive_minutes,certified,ruled_out,intrinsic_ambiguity,other_unresolved,reference_meets
+5,10,24,0,0,0,24
+5,30,24,0,0,0,24
+5,60,16,0,0,8,24
+10,10,17,1,4,2,23
+10,30,10,0,10,4,23
+10,60,4,0,14,6,23
+20,10,0,18,6,0,0
+20,30,0,4,20,0,0
+20,60,0,2,22,0,0

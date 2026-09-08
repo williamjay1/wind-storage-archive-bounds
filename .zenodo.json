@@ -1,0 +1,33 @@
+{
+  "title": "Wind storage archive bounds: reproducibility data and code",
+  "upload_type": "software",
+  "description": "Data and executable analysis accompanying Assessing battery storage delivery from aggregated wind power records: bounds and information limits. Includes reduced Kelmarsh and SMARTEOLE operating records, deterministic storage bounds, compatible-history checks, field results and engineering screening. Third-party data licenses are specified in DATA_PROVENANCE.md; MIT applies to original code. This is research software and data, not a journal publication.",
+  "creators": [
+    {
+      "name": "Zhang, Junjie",
+      "affiliation": "Shanghai International Studies University",
+      "orcid": "0009-0004-8821-4018"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "mit",
+  "keywords": [
+    "wind energy",
+    "battery storage",
+    "temporal aggregation",
+    "deterministic bounds",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16807551",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.7342466",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

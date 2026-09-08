@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "kelmarsh_cases": 252,
+  "smarteole_cases": 270,
+  "resolution_cases": 72,
+  "sensitivity_cases": 90,
+  "cross_script_agreement": "main/sensitivity and main/resolution endpoints agree",
+  "nested_grid_lower_monotonic": true,
+  "max_257_grid_computational_gap": 0.0044971303404963,
+  "max_1025_grid_computational_gap": 0.0005153090673957,
+  "max_grid_refinement_change": 0.00398182127310065,
+  "notes": "Deterministic verification of finite scenario outputs; not statistical confidence or submission readiness"
+}

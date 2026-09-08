@@ -1,0 +1,102 @@
+{
+  "kelmarsh": {
+    "cases": 252,
+    "total_width_pct_range": [
+      0.06851183390818,
+      0.9207469966987301
+    ],
+    "total_width_pct_median": 0.47027781991393003,
+    "gain_width_ratio_range": [
+      0.2122308379506028,
+      0.7348726709795965
+    ],
+    "gain_width_ratio_median": 0.42183065785316987,
+    "positive_gain_certificates": 252,
+    "median_gain_lower_fraction_actual": 0.8537604165266579
+  },
+  "smarteole_primary": {
+    "cases": 144,
+    "total_width_pct_range": [
+      0.48953494808903997,
+      2.7859970545229698
+    ],
+    "total_width_pct_median": 1.17964836316836,
+    "gain_width_ratio_range": [
+      0.9770316181354866,
+      2.763759040998661
+    ],
+    "gain_width_ratio_median": 1.7295052767856947,
+    "positive_gain_certificates": 135,
+    "median_gain_lower_fraction_actual": 0.38840956894132217
+  },
+  "smarteole_strict_sensitivity": {
+    "cases": 126,
+    "total_width_pct_range": [
+      0.0,
+      33.68674945608283
+    ],
+    "total_width_pct_median": 2.939207883307195,
+    "gain_width_ratio_range": [
+      2.577833146943719,
+      17.178960631291627
+    ],
+    "gain_width_ratio_median": 3.3779754558820825,
+    "positive_gain_certificates": 0,
+    "median_gain_lower_fraction_actual": 0.0
+  },
+  "smarteole_resolution": {
+    "10": {
+      "cases": 24,
+      "total_width_pct_range": [
+        0.06285865795319999,
+        0.23477270601980002
+      ],
+      "total_width_pct_median": 0.150907937507385,
+      "gain_width_ratio_range": [
+        0.122227220752466,
+        0.5239344121872135
+      ],
+      "gain_width_ratio_median": 0.33974014216778986,
+      "positive_gain_certificates": 24,
+      "median_gain_lower_fraction_actual": 0.8990098069734864
+    },
+    "30": {
+      "cases": 24,
+      "total_width_pct_range": [
+        0.34341327189598,
+        0.87459185033139
+      ],
+      "total_width_pct_median": 0.5668471874656901,
+      "gain_width_ratio_range": [
+        0.5367078333800507,
+        1.5422014748704538
+      ],
+      "gain_width_ratio_median": 1.030883917604772,
+      "positive_gain_certificates": 24,
+      "median_gain_lower_fraction_actual": 0.678934229347866
+    },
+    "60": {
+      "cases": 24,
+      "total_width_pct_range": [
+        0.74185765184824,
+        2.31450496358981
+      ],
+      "total_width_pct_median": 1.180967661206565,
+      "gain_width_ratio_range": [
+        1.0727204626688691,
+        2.6825823274283667
+      ],
+      "gain_width_ratio_median": 1.7629225147794365,
+      "positive_gain_certificates": 24,
+      "median_gain_lower_fraction_actual": 0.4223258374276364
+    }
+  },
+  "max_independent_lp_error_kelmarsh": 3.552713678800501e-15,
+  "max_independent_lp_error_smarteole": 4.867217739956686e-13,
+  "max_resolution_computational_gap": 0.0076211023259702,
+  "kelmarsh_interval_tightening_vs_generic": {
+    "min": 5.103992366031716,
+    "median": 10.317983660075644,
+    "max": 26.402039566063024
+  }
+}

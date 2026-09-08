@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "version": "1.0.0",
+  "cache_rebuild": "13 dataframes exactly equal to distributed caches",
+  "completed_field_audit": {
+    "kelmarsh": 252,
+    "smarteole": 270,
+    "resolution": 72,
+    "sensitivity": 90
+  },
+  "engineering_screening": 216,
+  "independent_checks": [
+    "storage_block",
+    "storage_initial_state",
+    "storage_robust_dp",
+    "storage_summary_fast",
+    "storage_witness",
+    "ambiguity_witnesses",
+    "validation_time_runs"
+  ],
+  "release_portability_fix": "Added missing pathlib.Path import in timestamp regression test; no numerical method change",
+  "scope": "Rechecked supplied results and independent tests; long main batches are supplied previously completed outputs, not rerun in this packaging step"
+}
