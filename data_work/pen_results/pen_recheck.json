@@ -1,0 +1,7 @@
+{
+  "turbines": 14,
+  "observations_per_turbine": 52560,
+  "hours": 4929,
+  "runs": 458,
+  "max_abs_error": 4.440892098500626e-16
+}

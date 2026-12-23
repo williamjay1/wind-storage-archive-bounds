@@ -1,5 +1,8 @@
 numpy==2.5.1
 pandas==3.0.5
 scipy==1.18.0
-pyarrow==25.0.0
+numba==0.67.0
 matplotlib==3.11.1
+# Optional original file rebuilding
+pyarrow==25.0.0
+requests==2.34.2

@@ -1,0 +1,13 @@
+{
+  "same_profile_pairs": 160,
+  "large": 96,
+  "max_lower_error": 1.7139067942650854e-15,
+  "max_large_upper_error": 4.833911049217932e-13,
+  "max_achievability_error": 7.068234886276059e-13,
+  "max_absolute_solver_gap": 3.608224830031759e-15,
+  "small_upper_gaps_gt_1em7": 22,
+  "max_small_upper_gap": 0.06841115000000002,
+  "min_small_upper_gap": -3.0531133177191805e-16,
+  "best_order_checks": 16506,
+  "max_best_order_error": 9.71445146547012e-17
+}

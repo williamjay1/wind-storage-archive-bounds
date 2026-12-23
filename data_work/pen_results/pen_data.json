@@ -1,0 +1,58 @@
+{
+  "doi": "10.5281/zenodo.16807304",
+  "url": "https://zenodo.org/records/16807304",
+  "creators": [
+    "Charlie Plumley",
+    "Roberta Takeuchi"
+  ],
+  "license": "CC BY 4.0",
+  "date": "2025-08-13",
+  "title": "Penmanshiel wind farm data",
+  "files": {
+    "Penmanshiel_WT_static.csv": {
+      "bytes": 2029,
+      "md5": "c4cd4191234c1a67a391fe5d2978256b"
+    },
+    "Penmanshiel_SCADA_2019_WT01-10_3112.zip": {
+      "bytes": 473518587,
+      "md5": "78389603cb4ae20a6a9b878f5a84bc7b"
+    },
+    "Penmanshiel_SCADA_2019_WT11-15_3117.zip": {
+      "bytes": 265354191,
+      "md5": "92747a976716c5f35d9ee6462958fd7a"
+    }
+  },
+  "turbine_ids": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+  ],
+  "power_kw": 2050,
+  "farm": {
+    "series": "PEN2019_farm",
+    "hours": 4929,
+    "runs": 458,
+    "longest": 127,
+    "median_run": 5.0,
+    "hours_in_runs_ge24": 2318,
+    "hours_in_runs_ge72": 516,
+    "first_start_utc": "2019-01-01T00",
+    "last_start_utc": "2019-12-31T15",
+    "interior_gap_hours": 3823,
+    "mean_pu": 0.44210943395264396,
+    "max_pu": 1.0007162221095574,
+    "above_nameplate": 11,
+    "X_sha256": "41a48ebae045329ca1188390b8810f373ccf1a830ede93b5420069abd59fe9b0"
+  }
+}

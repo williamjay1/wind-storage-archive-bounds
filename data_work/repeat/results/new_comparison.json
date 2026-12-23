@@ -1,0 +1,98 @@
+[
+  {
+    "rate": 5,
+    "interval": "10",
+    "old_cert": 24,
+    "new_cert": 24,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 5,
+    "interval": "30",
+    "old_cert": 24,
+    "new_cert": 24,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 5,
+    "interval": "60",
+    "old_cert": 16,
+    "new_cert": 24,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 10,
+    "interval": "10",
+    "old_cert": 17,
+    "new_cert": 19,
+    "old_ruled_out": 1,
+    "new_ruled_out": 1
+  },
+  {
+    "rate": 10,
+    "interval": "30",
+    "old_cert": 10,
+    "new_cert": 14,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 10,
+    "interval": "60",
+    "old_cert": 4,
+    "new_cert": 10,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 10.1,
+    "interval": "10",
+    "old_cert": 16,
+    "new_cert": 19,
+    "old_ruled_out": 1,
+    "new_ruled_out": 1
+  },
+  {
+    "rate": 10.1,
+    "interval": "30",
+    "old_cert": 9,
+    "new_cert": 14,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 10.1,
+    "interval": "60",
+    "old_cert": 4,
+    "new_cert": 10,
+    "old_ruled_out": 0,
+    "new_ruled_out": 0
+  },
+  {
+    "rate": 20,
+    "interval": "10",
+    "old_cert": 0,
+    "new_cert": 0,
+    "old_ruled_out": 18,
+    "new_ruled_out": 18
+  },
+  {
+    "rate": 20,
+    "interval": "30",
+    "old_cert": 0,
+    "new_cert": 0,
+    "old_ruled_out": 4,
+    "new_ruled_out": 4
+  },
+  {
+    "rate": 20,
+    "interval": "60",
+    "old_cert": 0,
+    "new_cert": 0,
+    "old_ruled_out": 2,
+    "new_ruled_out": 2
+  }
+]

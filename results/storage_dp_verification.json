@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "two_block_cases": 30,
-  "max_lower_bound_gap": 2.220446049250313e-16,
-  "reference": "Exhaustive Cartesian product of both blocks vertex trajectories; greedy independently checked against LP elsewhere",
-  "scope": "Development numerical verification, not a novelty or final theoretical audit"
-}

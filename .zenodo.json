@@ -1,7 +1,7 @@
 {
-  "title": "Exact storage delivery bounds: reproducibility data and code",
+  "title": "Battery delivery under wind export limits: data and code",
   "upload_type": "software",
-  "description": "Data and code for Exact storage delivery bounds from aggregated wind power records. Version 1.1.0 adds an exact two-parameter recursion, 600 independent verification cases, reruns 522 hourly field scenarios and 72 resolution cases, and provides compatible histories, efficiency and continuity sensitivities, computational benchmarks and period-energy screening. Original data licenses and attribution are documented in DATA_PROVENANCE.md. This is research software and data, not a journal publication.",
+  "description": "Reproducible calculations for What Wind Power Records Can Establish About Battery Delivery Under Export Limits by Junjie Zhang. This release contains normalized wind records from Sole du Moulin Vieux, Kelmarsh and Penmanshiel, Python implementations, independent optimization checks, scenario results and plotting code. It compares additional export with direct delivery on each compatible history. The data describe measured production under existing controls. The battery and export restrictions are modeled scenarios. Original code is MIT licensed. Original documentation and results are CC BY 4.0. Source data retain their original licenses. See DATA_PROVENANCE.md for attribution and processing details.",
   "creators": [
     {
       "name": "Zhang, Junjie",
@@ -9,7 +9,7 @@
       "orcid": "0009-0004-8821-4018"
     }
   ],
-  "version": "1.1.0",
+  "version": "2.0.0",
   "license": "mit",
   "keywords": [
     "wind energy",
@@ -28,6 +28,16 @@
       "identifier": "10.5281/zenodo.7342466",
       "relation": "isDerivedFrom",
       "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.16807304",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/williamjay1/wind-storage-archive-bounds/tree/v2.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
     }
   ]
 }

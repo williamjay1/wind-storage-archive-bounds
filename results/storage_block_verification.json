@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "cases": 120,
-  "max_objective_error": 1.7763568394002505e-15,
-  "reference": "Independent LP with initial and terminal state zero"
-}

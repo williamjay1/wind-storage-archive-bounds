@@ -1,0 +1,176 @@
+{
+  "Kelmarsh_SCADA_2016_3082.zip": {
+    "bytes": 97915553,
+    "md5": "ca8efbb6dbcfae3516583937eb5b5402"
+  },
+  "Kelmarsh_SCADA_2019_3085.zip": {
+    "bytes": 311269947,
+    "md5": "14348a1572b722e1be10e53cd145c39a"
+  },
+  "SMARTEOLE-WFC-open-dataset.zip": {
+    "bytes": 150226596,
+    "md5": "ffecd4b8cfe3ef3c744a5e0ff4a981c2"
+  },
+  "github-v1.0.1.zip": {
+    "bytes": 22875821,
+    "md5": "d99a0a3b082c097e1d43352c88cb373a"
+  },
+  "github-v1.1.0.zip": {
+    "bytes": 22994862,
+    "md5": "4978d83ae0ec5a4684eaecf70c4a5269"
+  },
+  "French_csv_match_sha256": "6266d1693b430474fcc0bc3b684d6d5f4f2a8489cdf5b704e5a7b3fbe2ed1a77",
+  "matching_v101_v110_rebuilt": {
+    "kelmarsh_1_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "eac778456476b26d5a71ac3a68b1bd02ce592d88b4e5818fb5defd4d867ca74d"
+    },
+    "kelmarsh_1_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "186856e3881ff788cd7dcd0eb964ac9d9c4da1d5984439e0ebbeb6a9b565b554"
+    },
+    "kelmarsh_2_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "96796e77aed8b29000521215b90b57f917dbd32c5d144b41f263027ba98217e9"
+    },
+    "kelmarsh_2_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "fde39c779975c819b41d3a3f368f1aa775a4a06684d2280b43f6093390eb45f7"
+    },
+    "kelmarsh_3_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "8091161dfa0b248685ae053a0cab1e8b642e3e3b798ec5e143d154ab346cd04d"
+    },
+    "kelmarsh_3_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "00c7bae331e9cbaf096c8669a2f7e964bc78575e9b815eb39cd3a06b80ef3f64"
+    },
+    "kelmarsh_4_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "0064f44e58d5471d9b803f34360bc0229a91ffee854b95a8445ae5872bd5597f"
+    },
+    "kelmarsh_4_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "a0497f2b4b726eee19256bea68e3f62070f8a18dc7d70738ed9af9ed7e04dc6f"
+    },
+    "kelmarsh_5_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "a04c544f6ab1f3c1b353d02fdfa9a2102297af0a7a3093b2d8f35442f7990f1e"
+    },
+    "kelmarsh_5_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "2dc20ea90a370e90db2d619b771a0ffc86a2be55392364f2acde3965a5aa3769"
+    },
+    "kelmarsh_6_2016.parquet": {
+      "rows": 52416,
+      "first": "2016-01-03 00:00:00+00:00",
+      "last": "2016-12-31 23:50:00+00:00",
+      "sha256": "fab4d4ccf774b367579bafb1274ad8fdf6cd4ae3f2c3932f7e20949a9c698a1c"
+    },
+    "kelmarsh_6_2019.parquet": {
+      "rows": 52560,
+      "first": "2019-01-01 00:00:00+00:00",
+      "last": "2019-12-31 23:50:00+00:00",
+      "sha256": "05a7f1cf75945dd513d8b656cf920d6154df1e3ad4df13da1267bee6a90bf656"
+    },
+    "smarteole_power_1min.parquet": {
+      "rows": 134661,
+      "first": "2020-02-17 16:30:00+00:00",
+      "last": "2020-05-24 23:59:00+00:00",
+      "sha256": "c51852afd4ec15d1d5b48d87df8f729c1ece24bfdb892a87d7f534e428eae5f8"
+    }
+  },
+  "submission/Manuscript_Source.zip": {
+    "D": "c64974107e00bdce70faf7a4163bff79353a17152010a7d8f2ce2ea57fbdda05",
+    "F": "c64974107e00bdce70faf7a4163bff79353a17152010a7d8f2ce2ea57fbdda05"
+  },
+  "SEGAN_Submission_Package.zip": {
+    "D": "1377dacce529c448a405e3050cc5ddeb3d8877997466a6343e867cf6c477f45e",
+    "F": "1377dacce529c448a405e3050cc5ddeb3d8877997466a6343e867cf6c477f45e"
+  },
+  "tex_in_zip": {
+    "Manuscript.tex": "350c22754d95032be6a56cf4bf13a0ef4fc6557f5a92e1ae5d51a10b921defb6"
+  },
+  "main_in_zip": {
+    "Manuscript.pdf": "0173617de9411211547a7822d3e33360dea9ec65b1036388d4ddfbbedada692c",
+    "Manuscript_Source.zip": "c64974107e00bdce70faf7a4163bff79353a17152010a7d8f2ce2ea57fbdda05"
+  },
+  "penmanshiel": {
+    "doi": "10.5281/zenodo.16807304",
+    "url": "https://zenodo.org/records/16807304",
+    "creators": [
+      "Charlie Plumley",
+      "Roberta Takeuchi"
+    ],
+    "license": "CC BY 4.0",
+    "date": "2025-08-13",
+    "title": "Penmanshiel wind farm data",
+    "files": {
+      "Penmanshiel_WT_static.csv": {
+        "bytes": 2029,
+        "md5": "c4cd4191234c1a67a391fe5d2978256b"
+      },
+      "Penmanshiel_SCADA_2019_WT01-10_3112.zip": {
+        "bytes": 473518587,
+        "md5": "78389603cb4ae20a6a9b878f5a84bc7b"
+      },
+      "Penmanshiel_SCADA_2019_WT11-15_3117.zip": {
+        "bytes": 265354191,
+        "md5": "92747a976716c5f35d9ee6462958fd7a"
+      }
+    },
+    "turbine_ids": [
+      "01",
+      "02",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "power_kw": 2050,
+    "farm": {
+      "series": "PEN2019_farm",
+      "hours": 4929,
+      "runs": 458,
+      "longest": 127,
+      "median_run": 5.0,
+      "hours_in_runs_ge24": 2318,
+      "hours_in_runs_ge72": 516,
+      "first_start_utc": "2019-01-01T00",
+      "last_start_utc": "2019-12-31T15",
+      "interior_gap_hours": 3823,
+      "mean_pu": 0.44210943395264396,
+      "max_pu": 1.0007162221095574,
+      "above_nameplate": 11,
+      "X_sha256": "41a48ebae045329ca1188390b8810f373ccf1a830ede93b5420069abd59fe9b0"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+series,hours,runs,longest,median_run,hours_in_runs_ge24,hours_in_runs_ge72,first_start_utc,last_start_utc,interior_gap_hours,mean_pu,max_pu,above_nameplate,X_sha256
+PEN2019_farm,4929,458,127,5.0,2318,516,2019-01-01T00,2019-12-31T15,3823,0.44210943395264396,1.0007162221095574,11,41a48ebae045329ca1188390b8810f373ccf1a830ede93b5420069abd59fe9b0
